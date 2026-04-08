@@ -1,0 +1,10 @@
+# Datasets
+face_mask_dataset.zip
+face_mask_dataset/
+
+# Rendered output
+output/
+
+# Python cache
+__pycache__/
+*.pyc
